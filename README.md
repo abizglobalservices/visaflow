@@ -2,7 +2,7 @@
 
 Website for Compass Groups, Dubai, UAE. UAE business setup, 2 year residence visa, business bank accounts, fine reduction, POS machines and farm house booking.
 
-- Live site: https://abizglobalservices.github.io/visaflow/?v=13
+- Live site: https://abizglobalservices.github.io/visaflow/?v=14
 - Pages: 11 (Home, About, Contact, Privacy, Terms of Service, 6 service pages) plus a 404 page
 - Contact: +971 54 468 1919 (call and WhatsApp), compasspointbts@gmail.com, Mai Tower, Al Nahda 1, Dubai, UAE
 
