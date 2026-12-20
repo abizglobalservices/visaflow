@@ -1,6 +1,6 @@
-# Compass Point Business & Travel Service
+# Compass Groups
 
-Website for Compass Point Business & Travel Service, Dubai, UAE. UAE business setup, 2 year residence visa, business bank accounts, fine reduction, POS machines and farm house booking.
+Website for Compass Groups, Dubai, UAE. UAE business setup, 2 year residence visa, business bank accounts, fine reduction, POS machines and farm house booking.
 
 - Live site: https://abizglobalservices.github.io/visaflow/?v=7
 - Pages: 11 (Home, About, Contact, Privacy, Terms of Service, 6 service pages) plus a 404 page
